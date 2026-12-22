@@ -1,0 +1,21 @@
+:root{--navy:#162640;--gold:#a8823f}
+header{background:#faf6ee;color:var(--navy);border-bottom:1px solid #e6dcc8}
+nav{color:var(--navy)}
+.outline{border-color:#c9b48a;color:var(--navy)}
+.hero{background:radial-gradient(circle at 80% 40%,#fffdf8,#f3ecdf 55%);color:var(--navy)}
+.lead{color:#4a4f5c}.direct{color:#6b6f78}
+body .hero aside img{box-shadow:0 20px 60px #a8823f33;border-radius:50%}
+.button{background:var(--gold);color:#fff}
+.practice{background:var(--navy)}
+.areas article{border-bottom-color:#2c3c57}.areas{border-top-color:#2c3c57}.areas p{color:#b7bfcc}
+.portrait{background:radial-gradient(circle,#c7aa6c22,var(--navy) 65%)}
+.portrait.photo{background:var(--navy)}
+body .contact{background:#e9dcc1}
+body .contact .button.dark{background:var(--navy)}
+footer{background:#101b2e}
+@media(max-width:850px){header nav{border-top-color:#e6dcc8}}
+/* artigos: fundo escuro em azul-marinho */
+body .post{background:radial-gradient(circle at 80% 0%,#1f2f4d,#121d31 55%)}
+body .byline,body .fontes{border-color:#3a4a66}
+body .aviso{background:#1a2740}
+body .card{background:#172440;border-color:#33456a}
