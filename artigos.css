@@ -22,5 +22,5 @@
 .card h2{font:400 25px/1.25 Georgia,serif;color:#f0ede4;margin:12px 0 10px}
 .card p{font-size:15px;line-height:1.65;color:#b9b5a8;margin-bottom:14px}
 .card .ler{font-size:13px;font-weight:bold;color:#d4b56f;letter-spacing:.5px}
-@media(max-width:600px){.post{padding:34px 6vw 70px}.texto{font-size:16.5px}.texto p,.texto li{text-align:left}.card{padding:22px}}
+@media(max-width:600px){.post{padding:34px 6vw 70px}.texto{font-size:16.5px}.card{padding:22px}}
 .post h1{color:#f6f2e8}.post .eyebrow{color:#c9a961}
